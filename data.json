@@ -1,0 +1,21 @@
+{
+  "patients": [
+    {
+      "mrn": 7644,
+      "name": "test1",
+      "age": 19,
+      "gender": "Male",
+      "cond": "cancer",
+      "tests": [
+        {
+          "type": "glucose",
+          "value": 180,
+          "note": "sgeh",
+          "date": "2025-09-18"
+        }
+      ],
+      "notes": [],
+      "medicines": []
+    }
+  ]
+}
